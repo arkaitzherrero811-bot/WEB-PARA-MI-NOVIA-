@@ -1,0 +1,40 @@
+body {
+    background-color: #fce4ec; /* Un color de fondo suave y romántico */
+    font-family: 'Georgia', serif; /* Una fuente elegante */
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* El contenedor principal de todo el contenido */
+.contenedor {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px; /* Bordes redondeados */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* Una sombra sutil */
+    max-width: 700px;
+    text-align: center;
+}
+
+/* Estilos para los títulos */
+h1, h2 {
+    color: #d81b60; /* Un color rosa fuerte para los títulos */
+}
+
+/* Estilos para la foto principal */
+.foto-principal img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* Estilos para el pie de página */
+footer {
+    margin-top: 30px;
+    font-style: italic;
+    color: #777;
+}
